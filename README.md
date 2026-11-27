@@ -323,3 +323,15 @@ CSS custom-property design system (no UI framework)
 Clinical text © Dr. Frances Gaik (lifecoachdoc.net). Review excerpts © their stated
 publications. This redesign is a presentation layer; medical content is informational
 and not a substitute for professional care.
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ZETIC7Z/LIFECOACH-BOOK-AUTHOR-WEBSITE-V.1&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/LIFECOACH-BOOK-AUTHOR-WEBSITE-V.1&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/LIFECOACH-BOOK-AUTHOR-WEBSITE-V.1&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZETIC7Z/LIFECOACH-BOOK-AUTHOR-WEBSITE-V.1&type=Date" />
+ </picture>
+</a>
